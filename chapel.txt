@@ -5,3 +5,10 @@ GIT WORK FLOW SUMMARY
 *git status    #[to check the status of the files]
 *git add .     #[to add everything to what will be committed]
 *git add [filename00] #git add chapel.txt
+
+PUSHING TO REMOTE
+
+ADD THE ALIAS OF THE REPO
+EG
+
+git remote add  https://github.com/ENGR-EMMA-CLASS32-DEVOPS/ENG-EMMA-PUBLIC-REPO.git
