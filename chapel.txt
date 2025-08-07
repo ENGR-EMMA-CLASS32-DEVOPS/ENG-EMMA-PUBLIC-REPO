@@ -1,1 +1,7 @@
 emmanuel is extremely, exceedingly, overflowingly, superabundantly favoured by God and humanity.
+
+GIT WORK FLOW SUMMARY
+*git init      #start the git project
+*git status    #[to check the status of the files]
+*git add .     #[to add everything to what will be committed]
+*git add [filename00] #git add chapel.txt
